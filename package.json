@@ -1,0 +1,16 @@
+{
+  "name": "dudu-game-last-containment-officer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "嘟嘟 GAME：最後一名收容員 — 單一 HTML 離線 3D 第一人稱恐怖生存遊戲",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/test.cjs"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  }
+}
